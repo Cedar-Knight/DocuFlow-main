@@ -1,3 +1,5 @@
+> Standalone snapshot of [lulabs-org/DocuFlow](https://github.com/lulabs-org/docuflow). For my DOCX preview changes, see [the fork](https://github.com/Cedar-Knight/DocuFlow).
+
 # 文档自动化平台
 
 一个基于 Next.js 14 构建的现代化文档生成平台，专注于提供一站式文档生成解决方案。支持各种专业文档和证书的自动化生成，包括录取通知书、培训证书、发票等。
